@@ -12,3 +12,6 @@ Alongside authentication, Kryptedauth provides an EVE Online auditing and human 
 1. Joe has an account on our central authentication service. He plays the game EVE Online, and is in our in-game group. Joe will be able to link his EVE Online account with our service, which will automatically assign Joe the "EVE" role. When he leaves our in-game group, his roles will be revoked.
 
 2. George would like to apply to our community. He applies through Kryptedauth, and our recruitment team are able to learn more about him and set up an interview.
+
+**How does it work?**
+Kryptedauth has a large number of integrations with different APIs, such as EVE Online, Discord, and Discourse. It is constantly interacting with these APIs to complete its task.
