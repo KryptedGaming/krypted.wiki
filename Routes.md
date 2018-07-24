@@ -1,3 +1,4 @@
+I hope to migrate to a RESTful API in the next version, so that I can implement the front-end in something more modern, like Angular.
 # Core
 | URL  | Description |
 | ------------- | ------------- |
@@ -6,13 +7,3 @@
 | /user/groups/  | POST/DELETE |
 | /user/applications/  | GET/POST/PUT/DELETE |
 | /guilds/applications/  | GET/POST/PUT/DELETE |
-
-# Authentication
-| URL  | Description |
-| ------------- | ------------- |
-| /accounts/login  | Login a user  |
-| /accounts/logout  | Logout a user  |
-| /accounts/password/reset  | Reset password  |
-| /accounts/password/reset/<token>/  | Reset password  |
-| /accounts/password/reset/callback  | Reset password  |
-| /accounts/password/reset/complete  | Reset password  |
