@@ -126,3 +126,24 @@ ModuleGroup() {
  group: one2one
 }
 ```
+
+# Game Models
+## EVE Online
+```
+EveToken() {
+ // same as v2
+}
+```
+
+```
+EveCharacter() {
+ // same as v2
+}
+```
+
+```
+EveCorporation() {
+ // same as v2
+}
+```
+
