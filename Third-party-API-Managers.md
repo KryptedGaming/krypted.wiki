@@ -1,1 +1,0 @@
-Architecture for the API managers
