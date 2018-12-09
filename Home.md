@@ -7,9 +7,9 @@ The web application is broken into modules in the following schema:
 
 Modules can run on their own, given that they are supplied the core modules. Ideally moving forward, all dependencies that Core has on other modules will be optional (whether or not the module is loaded or not). 
 
-## Module Convention
-The "convention" for my modules has been something that I've been working on for over two years now, but ultimately they boil down to the following rules:
-* Modules handle all of their own URLs, to be imported by core
-* All raw API wrappers are placed in a `client.py` file, in an object (e.g `DiscordClient`)
-* Raw API wrappers return responses, which are handled by `tasks.py`. Tasks handle the logic and retry if they hit ratelimits, etc.
-* I like to break up `views.py` as I see fit. For example, EVE's SSO is separate than normal views
+## Architecture Guidelines
+The goal is to avoid huge batch calls and keep a constant stream of background tasks so that we don't end up with states where nuke server resources. 
+
+To give you an idea of what I'm talking about, instead of running a huge method that goes through all of the users and does a ton of processing, I'd rather do a huge method that throws tons of user tasks on a queue, which are slowly chipped away by workers.
+
+Multiple queues are handled for rate limits, things like Discord and Discourse only need one worker running concurrent threads while I just slap a rate limit on the particular task methods.
