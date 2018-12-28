@@ -1,4 +1,4 @@
-Modules (app/modules) are for third-party service integrations like Discord, Discourse, and Teamspeak. 
+Modules (app/modules) are for third-party service integrations like Discord, Discourse, and Teamspeak, as well as standalone "plugins" for auth.
 
 Essentially, their main purpose is to sync groups, users, and permissions across a multitude of platforms. For Discord, this means creating and updating server groups, as well as assigning groups to users. 
 
