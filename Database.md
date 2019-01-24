@@ -5,7 +5,9 @@
 
 # Core
 * UserInfo()
+  * Holds existing User fields, O2O to User
 * GroupInfo()
+  * Holds existing Group fields, O2O to Group
 * GroupRequest()
 
 # Modules
