@@ -35,9 +35,9 @@ Dependencies: Engagement Module
 Optional Dependencies: Guild Module
 
 * UserStatistic()
- * O2O to User, `related_name=user_statistic`
+  * O2O to User, `related_name=user_statistic`
 * GuildStatistic() 
- * O2O to Guild, `related_name=guild_statistic`
+  * O2O to Guild, `related_name=guild_statistic`
 
 ### Discord Module 
 * DiscordGroup()
